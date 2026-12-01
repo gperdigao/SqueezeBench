@@ -20,6 +20,17 @@ lower bound and the best proved upper bound, and squeezes `f` between them.
 At every `n`, `lower record n ≤ f n ≤ upper record n`, proved in Lean. The picture is a
 schematic, not data from one problem.
 
+## Check a record
+
+To reproduce the Lean build for the [Ramsey lower-bound record V013](SqueezeBench/Problems/Ramsey/Records/Lower/V013), run these commands from a clone with [elan](https://lean-lang.org/install/) installed:
+
+```sh
+lake exe cache get
+lake build SqueezeBench.Problems.Ramsey.Records.Lower.V013.Proof
+```
+
+See the [verification workflow](#contributing-a-record) for the independent-kernel checks required of new submissions.
+
 ## How it works
 
 A **record** is a Lean function `ℕ → ℕ` with a machine-checked proof that it bounds `f`.
